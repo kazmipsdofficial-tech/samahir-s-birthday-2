@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>Happy Birthday Samahir 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #ffeef8);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow-x: hidden;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.2em;
+      color: #ff4d88;
+      text-shadow: 0 0 10px #ff99cc;
+      animation: glow 2s infinite alternate;
+      margin: 10px;
+    }
+    h2 {
+      font-size: 1.2em;
+      color: #ff3385;
+      margin: 5px;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff99cc; }
+      to { text-shadow: 0 0 20px #ff4d88; }
+    }
+    /* Popup styles */
+    .popup, .modal {
+      position: fixed;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      background: #fff0f6;
+      border: 2px solid #ff80bf;
+      border-radius: 20px;
+      padding: 15px;
+      text-align: center;
+      display: none;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 90%;
+      max-width: 350px;
+      font-size: 0.95em;
+    }
+    .popup button, .modal button {
+      margin-top: 10px;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 25px;
+      background: #ff66a3;
+      color: white;
+      font-size: 0.9em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .popup button:hover, .modal button:hover {
+      background: #ff3385;
+    }
+    .confetti {
+      position: fixed;
+      width: 8px;
+      height: 8px;
+      background: #ff66a3;
+      top: 0;
+      left: 50%;
+      opacity: 0.8;
+      animation: fall 3s linear forwards;
+    }
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(100vh) rotate(720deg); }
+    }
+
+    /* Mobile adjustments */
+    @media (max-width: 480px) {
+      h1 { font-size: 1.8em; }
+      h2 { font-size: 1em; }
+      .popup, .modal { padding: 12px; font-size: 0.9em; }
+      .popup button, .modal button { font-size: 0.85em; padding: 7px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Happy Birthday 💖</h1>
+  <h2>Happy Birthday Samahir 💖</h2>
+
+  <!-- First Popup -->
+  <div id="firstPopup" class="popup">
+    <p>Paper chal rhy h, koi bt hy — Birthday to aik dafa ati hy 🎂✨</p>
+    <button onclick="openMainModal()">🎂❤️</button>
+  </div>
+
+  <!-- Main Modal -->
+  <div id="mainModal" class="modal">
+    <h2>Happy Birthday Samahir 🎂❤️ 🤗</h2>
+    <p>
+      Hamari horror movies wali yaadein 👻🍿 hamesha special rahengi.  
+      Abhi papers ka time hai 📚✍️ aur birthday bhi aa gaya 🤣✨,  
+      dua hai Allah apko hamesha successful kare,  
+      aur aap ki zindagi hamesha khushiyon se bhari rahe 🌸🌟  
+      Again happy birthday 💖🎉.
+    </p>
+    <button onclick="finalPopup()">Click Me</button>
+    <br/>
+    <button onclick="closeMainModal()">Close</button>
+  </div>
+
+  <script>
+    // Show first popup when page loads
+    window.onload = function () {
+      document.getElementById("firstPopup").style.display = "block";
+    };
+
+    function openMainModal() {
+      document.getElementById("firstPopup").style.display = "none";
+      document.getElementById("mainModal").style.display = "block";
+      launchConfetti(40);
+    }
+
+    function closeMainModal() {
+      document.getElementById("mainModal").style.display = "none";
+    }
+
+    function finalPopup() {
+      alert("🎉 Happy Birthday Samahir 🎂 — Enjoy your day! 🎉");
+      launchConfetti(80);
+    }
+
+    // Simple confetti generator
+    function launchConfetti(num) {
+      for (let i = 0; i < num; i++) {
+        let conf = document.createElement("div");
+        conf.classList.add("confetti");
+        conf.style.left = Math.random() * window.innerWidth + "px";
+        conf.style.backgroundColor = getRandomColor();
+        conf.style.animationDuration = 2 + Math.random() * 3 + "s";
+        document.body.appendChild(conf);
+        setTimeout(() => conf.remove(), 4000);
+      }
+    }
+    function getRandomColor() {
+      const colors = ["#ff66a3","#ffb3d9","#ff3385","#ff80bf","#ffe6f2"];
+      return colors[Math.floor(Math.random()*colors.length)];
+    }
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>Happy Birthday Samahir 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #ffeef8);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow-x: hidden;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.2em;
+      color: #ff4d88;
+      text-shadow: 0 0 10px #ff99cc;
+      animation: glow 2s infinite alternate;
+      margin: 10px;
+    }
+    h2 {
+      font-size: 1.2em;
+      color: #ff3385;
+      margin: 5px;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff99cc; }
+      to { text-shadow: 0 0 20px #ff4d88; }
+    }
+    /* Popup styles */
+    .popup, .modal {
+      position: fixed;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      background: #fff0f6;
+      border: 2px solid #ff80bf;
+      border-radius: 20px;
+      padding: 15px;
+      text-align: center;
+      display: none;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 90%;
+      max-width: 350px;
+      font-size: 0.95em;
+    }
+    .popup button, .modal button {
+      margin-top: 10px;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 25px;
+      background: #ff66a3;
+      color: white;
+      font-size: 0.9em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .popup button:hover, .modal button:hover {
+      background: #ff3385;
+    }
+    .confetti {
+      position: fixed;
+      width: 8px;
+      height: 8px;
+      background: #ff66a3;
+      top: 0;
+      left: 50%;
+      opacity: 0.8;
+      animation: fall 3s linear forwards;
+    }
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(100vh) rotate(720deg); }
+    }
+
+    /* Mobile adjustments */
+    @media (max-width: 480px) {
+      h1 { font-size: 1.8em; }
+      h2 { font-size: 1em; }
+      .popup, .modal { padding: 12px; font-size: 0.9em; }
+      .popup button, .modal button { font-size: 0.85em; padding: 7px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Happy Birthday 💖</h1>
+  <h2>Happy Birthday Samahir 💖</h2>
+
+  <!-- First Popup -->
+  <div id="firstPopup" class="popup">
+    <p>Paper chal rhy h, koi bt hy — Birthday to aik dafa ati hy 🎂✨</p>
+    <button onclick="openMainModal()">🎂❤️</button>
+  </div>
+
+  <!-- Main Modal -->
+  <div id="mainModal" class="modal">
+    <h2>Happy Birthday Samahir 🎂❤️ 🤗</h2>
+    <p>
+      Hamari horror movies wali yaadein 👻🍿 hamesha special rahengi.  
+      Abhi papers ka time hai 📚✍️ aur birthday bhi aa gaya 🤣✨,  
+      dua hai Allah apko hamesha successful kare,  
+      aur aap ki zindagi hamesha khushiyon se bhari rahe 🌸🌟  
+      Again happy birthday 💖🎉.
+    </p>
+    <button onclick="finalPopup()">Click Me</button>
+    <br/>
+    <button onclick="closeMainModal()">Close</button>
+  </div>
+
+  <script>
+    // Show first popup when page loads
+    window.onload = function () {
+      document.getElementById("firstPopup").style.display = "block";
+    };
+
+    function openMainModal() {
+      document.getElementById("firstPopup").style.display = "none";
+      document.getElementById("mainModal").style.display = "block";
+      launchConfetti(40);
+    }
+
+    function closeMainModal() {
+      document.getElementById("mainModal").style.display = "none";
+    }
+
+    function finalPopup() {
+      alert("🎉 Happy Birthday Samahir 🎂 — Enjoy your day! 🎉");
+      launchConfetti(80);
+    }
+
+    // Simple confetti generator
+    function launchConfetti(num) {
+      for (let i = 0; i < num; i++) {
+        let conf = document.createElement("div");
+        conf.classList.add("confetti");
+        conf.style.left = Math.random() * window.innerWidth + "px";
+        conf.style.backgroundColor = getRandomColor();
+        conf.style.animationDuration = 2 + Math.random() * 3 + "s";
+        document.body.appendChild(conf);
+        setTimeout(() => conf.remove(), 4000);
+      }
+    }
+    function getRandomColor() {
+      const colors = ["#ff66a3","#ffb3d9","#ff3385","#ff80bf","#ffe6f2"];
+      return colors[Math.floor(Math.random()*colors.length)];
+    }
+  </script>
+</body>
+</html>
